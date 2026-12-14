@@ -1,10 +1,8 @@
-<img src="astrid-legal-logo.png" alt="Astrid Legal logo" width="96" height="96" align="left">
+<p align="center"><img src="astrid-legal-logo.png" alt="Astrid Legal logo" width="120" height="120"></p>
 
-# Astrid Legal
+<h1 align="center">Astrid Legal</h1>
 
-**AI meeting notes and billable hours for law firms.** [astrid.legal](https://astrid.legal)
-
-<br clear="left">
+<p align="center"><strong>AI meeting notes and billable hours for law firms.</strong> <a href="https://astrid.legal">astrid.legal</a></p>
 
 Astrid Legal is an AI notetaker built for law firms. It captures phone calls, video meetings and in-person conversations, drafts a note that an attorney approves before anything is filed, files it to Clio, MyCase, Smokeball, Lawcus or CasePeer, and drafts a time entry from each call on an hourly matter. Firms can pause a recording, place a matter on legal hold and set how long recordings and transcripts are kept.
 
